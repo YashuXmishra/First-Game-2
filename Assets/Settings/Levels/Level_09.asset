@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33e31679640f15a4e90407120048446c, type: 3}
+  m_Name: Level_09
+  m_EditorClassIdentifier: Assembly-CSharp::BubbleShooter.LevelConfig
+  levelNumber: 9
+  scoreTarget: 450000
+  patternType: 8
+  startingRows: 9
+  colorCount: 6
+  shotsPerNewRow: 3
+  rowsPerDrop: 2
+  rowSlideDuration: 0.17333333
+  bubbleFallGravity: 23.222221
+  dangerLineY: -2.5055556
+  rushBubblesPerShot: 6
+  rushMaxRows: 5
+  powerUpChance: 0.018888889
+  powerChanceMultiplier: 0.6333333
+  stoneChance: 0.12857144
+  lockedChance: 0.124
+  movingChance: 0.096666664
+  bombTrapChance: 0.05
